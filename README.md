@@ -1,14 +1,15 @@
 # PSYCHRONIC_MovementDebug
 
-[v1.0.0] Movement Debug Tool
+Movement Debug Tool
 
-## What This Is
+## What It Does
 
-This repository contains a standalone **RPG Maker MZ plugin** from Psychronic.
+Console-driven diagnostic tool for debugging event movement issues. Open the developer console (F12) in the PLAYTEST window and use:.
 
-## Plugin File
+## Compatibility
 
-- `PSYCHRONIC_MovementDebug.js`
+- RPG Maker MZ
+- JavaScript plugin for `js/plugins/`
 
 ## Installation
 
@@ -20,11 +21,11 @@ This repository contains a standalone **RPG Maker MZ plugin** from Psychronic.
 
 This version was exported from the RPG Reactor Complex template source plugin folder.
 
-Current source version: 1.0.0
-
 ## Author
 
 Psychronic
+
+https://psychronic.itch.io
 
 ## License
 
