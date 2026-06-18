@@ -6,7 +6,7 @@ Movement Debug Tool
 
 ## What It Does
 
-Console-driven diagnostic tool for debugging event movement issues. Open the developer console (F12) in the PLAYTEST window and use.
+PSYCHRONIC_MovementDebug.js.
 
 ## Plugin File
 
@@ -24,6 +24,8 @@ Console-driven diagnostic tool for debugging event movement issues. Open the dev
 4. Configure any plugin parameters or commands listed below.
 
 ## Full Plugin Help
+
+PSYCHRONIC_MovementDebug.js
 
 Console-driven diagnostic tool for debugging event movement issues.
 Open the developer console (F12) in the PLAYTEST window and use:
